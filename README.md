@@ -1,8 +1,18 @@
-# WSQ — Develop Multi AI Agent Applications with Gemini Agent ADK
+# Develop Multi AI Agent Applications with Gemini Agent ADK
 
-**Course Code:** TGS-2024042961
-**Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)
-**Duration:** 2 days · 16 training hours
+Design, build and evaluate multi-agent LLM applications with Google's Agent Development Kit and Gemini.
+
+| Course detail | Information |
+|---|---|
+| Course code | `TGS-2024042961` |
+| Programme | WSQ |
+| Duration | 2 days / 16 training hours |
+| Current courseware | v1.4 |
+| Registration | [View course details and register](https://www.tertiarycourses.com.sg/wsq-develop-multi-ai-agent-applications-with-gemini-agent-adk.html) |
+| Funding | Up to 70% course-fee funding for eligible learners (SME employees or the Mid-Career Enhanced Subsidy; up to 50% baseline). Eligibility, attendance, assessment and funding-validity terms apply. |
+| Provider | Tertiary Infotech Academy Pte Ltd (UEN 201200696W) |
+
+## About the course
 
 Courseware and hands-on lab repository for the WSQ course *Develop Multi AI Agent Applications
 with Gemini Agent ADK*, built on Google's open-source [Agent Development Kit (ADK)](https://google.github.io/adk-docs/)
@@ -183,15 +193,16 @@ agent = Agent(..., output_schema=Recipe)
 
 The **Learner Guide** carries the full step-by-step instructions for all 18 labs, plus reference
 sections on core ADK patterns, evaluating a RAG pipeline, and assessing the feasibility of an
-agent application.
+agent application. The deck includes the "Login to LMS and Download Course Material" slide showing
+the current [LMS-TMS](https://lms-tms.tertiaryinfotech.com) sign-in page.
 
-The **Trainer Slides** (v1.4, 162 slides) teach each lab as a four-part unit — briefing →
+The **Trainer Slides** (v1.4, 163 slides) teach each lab as a four-part unit — briefing →
 process map → procedure with the actual commands → verification with troubleshooting — alongside
 comparison matrices, decision maps, worked code examples and native charts. Slide transitions are
 deliberately restrained (content fades, section dividers push), with click-through reveals on the
 process maps so a stage can be discussed before the next appears.
 
-> The assessment set is confidential and is **not** published in this repository.
+> **Public/private distribution boundary:** the assessment set (question papers and answer keys), the Facilitator Guide, the Assessment Plan and trainer reference material are confidential and are **not** published in this repository. Answer keys are never linked from the LMS.
 
 ---
 
